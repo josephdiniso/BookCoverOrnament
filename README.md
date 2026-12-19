@@ -8,7 +8,7 @@ All code was written using AI, guided by me.
 
 Every year, my wife makes a Christmas ornament with miniatures of the books she read that year:
 
-![Image of a clear Christmas ornament filled with miniature book covers](./docs/images/Ornament.png)
+<img src="./docs/images/Ornament.png" alt="Image of a clear Christmas ornament filled with miniature book covers" width="300">
 
 If you read 5 books a year, manually formatting the book covers and printing them is easy. But if you're like my wife and you read 150+ books a year, you'll want to automate it.
 
